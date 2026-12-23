@@ -1,0 +1,19 @@
+# PAgE 2026 (1st PAgE), held with PLDI 2026
+# source: https://pldi26.sigplan.org/home/page-2026 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Shraddha Barke {Shraddha Barke Dblpccixjbag} [organizer]; Peli de Halleux {Peli de Halleux Dblpdhxdeah} [organizer]; Dan Grossman {Dan Grossman Dblpgxdangrossman} [organizer]; Madan Musuvathi {Madan Musuvathi Dblpjfxgfhi} [organizer]; Dawn Song {Dawn Song Dblpsxdxsong} [organizer]; Ben Zorn {Ben Zorn Dblpzxbgzorn} [organizer]
+@session Programme | 
+@keynote Formal Methods for Frontier AI Systems | Gagandeep Singh
+@talk Agentic Code Reasoning | Shubham Ugare {Shubham Ugare Dblpcchxdabe}; Satish Chandra {Satish Chandra Dblpcxsatishchandra}
+@talk Towards Verified Code Reasoning by LLMs | Meghana Aparna Sistla {Meghana Aparna Sistla Dblpcehxbdjb}; Gogul Balakrishnan {Gogul Balakrishnan Dblpigxfbag}; Patrick Rondon {Patrick Rondon Dblpccgxfhgh}; José Pablo Cambronero {José Pablo Cambronero Dblpcaexdhbb}; Michele Tufano {Michele Tufano Dblpbggxejfh}; Satish Chandra {Satish Chandra Dblpcxsatishchandra}
+@talk Testing, Credible Compilation, and Verification in the Axon Verified Compiler in Lean and Claude Code | Martin C. Rinard {Martin C. Rinard Dblprxmartincrinard}
+@talk The Next Frontier for AI-Generated Kernels: Correctness | Guido Martínez {Guido Martínez Dblpbifxagfh}; Tyler Sorensen {Tyler Sorensen Dblpeexjgahyb}
+@talk Testing LLM-Generated Distributed Protocol Code | Ankush Das {Ankush Das Dblpbgbxcbbb}; Brendan Coyne
+@talk Combining Agentic AI and Lightweight Formal Methods To Find Bugs in a Production Hypervisor | Hiroyuki Katsura {Hiroyuki Katsura Dblpchjxfcef}; Kayvan Memarian {Kayvan Memarian Dblpcixbaiba}; Peter Sewell {Peter Sewell Dblphexbif}
+@talk From Workarounds to Root Causes: Experience Using Agentic Workflows to Debug Complex Browser GPU Compiler Stacks | Abhijit Ramesh {Abhijit Ramesh Dblpdfhxecba}; Reese Levine {Reese Levine Dblpddjxaije}; Tyler Sorensen {Tyler Sorensen Dblpeexjgahyb}
+@talk Event-based Design Abstractions for Agent Harnesses | McCoy Becker {McCoy Becker Dblpdiaxgeai}; Matin Ghavami {Matin Ghavami Dblpdafxeehd}; Fabian Zaiser {Fabian Zaiser Dblpcejxffhi}; Timothy J. O'Donnell {Timothy J. O'Donnell Dblpijxdbii}; Martin C. Rinard {Martin C. Rinard Dblprxmartincrinard}; Joshua B. Tenenbaum {Joshua B. Tenenbaum Dblptxjoshuabtenenbaum}; Vikash Mansinghka {Vikash Mansinghka Dblpcdxbhdb}
+@talk Lumos: Let there be Language Model System Certification | Isha Chaudhary {Isha Chaudhary Dblpdeaxdjca}; Vedaant Jain {Vedaant Jain Dblpeefxgjia}; Prineet Parhar; Kavya Sachdeva {Kavya Sachdeva Dblpecexfbic}; Avaljot Singh {Avaljot Singh Dblpddjxajdg}; Sayan Ranu {Sayan Ranu Dblpdixhgi}; Gagandeep Singh {Gagandeep Singh Dblpgexdhehyb}
+@talk Lazy Validation and Self-Healing for Agentic Programs | Theodoros Tsampouris {Theodoros Tsampouris Dblpecdxjccb}; Eleftherios Ioannidis {Eleftherios Ioannidis Dblpcebxgdhj}; Andreas Symeonidis
+@keynote Can Coding Agents Write Verifiably Correct Software? | Shan Lu {Shan Lu Dblpdbxfjbgyb}

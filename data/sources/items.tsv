@@ -1,0 +1,17 @@
+# One row per programme item of PAgE. Read by tools/import_items.py.
+year	kind	title	people	source
+2026	session	Organizers		https://pldi26.sigplan.org/home/page-2026
+2026	talk	Organizing committee	Shraddha Barke [organizer]#228/9106;Peli de Halleux [organizer]#37/3407;Dan Grossman [organizer]#g/DanGrossman;Madan Musuvathi [organizer]#95/6578;Dawn Song [organizer]#s/DXSong;Ben Zorn [organizer]#z/BGZorn	https://pldi26.sigplan.org/home/page-2026
+2026	session	Programme		https://pldi26.sigplan.org/home/page-2026
+2026	keynote	Formal Methods for Frontier AI Systems	Gagandeep Singh#	https://pldi26.sigplan.org/home/page-2026
+2026	talk	Agentic Code Reasoning	Shubham Ugare#227/3014;Satish Chandra#c/SatishChandra	https://pldi26.sigplan.org/home/page-2026
+2026	talk	Towards Verified Code Reasoning by LLMs	Meghana Aparna Sistla#247/1391;Gogul Balakrishnan#86/5106;Patrick Rondon#226/5767;José Pablo Cambronero#204/3711;Michele Tufano#166/4957;Satish Chandra#c/SatishChandra	https://pldi26.sigplan.org/home/page-2026
+2026	talk	Testing, Credible Compilation, and Verification in the Axon Verified Compiler in Lean and Claude Code	Martin C. Rinard#r/MartinCRinard	https://pldi26.sigplan.org/home/page-2026
+2026	talk	The Next Frontier for AI-Generated Kernels: Correctness	Guido Martínez#185/0657;Tyler Sorensen#44/9607-1	https://pldi26.sigplan.org/home/page-2026
+2026	talk	Testing LLM-Generated Distributed Protocol Code	Ankush Das#161/2111;Brendan Coyne#	https://pldi26.sigplan.org/home/page-2026
+2026	talk	Combining Agentic AI and Lightweight Formal Methods To Find Bugs in a Production Hypervisor	Hiroyuki Katsura#279/5245;Kayvan Memarian#28/10810;Peter Sewell#74/185	https://pldi26.sigplan.org/home/page-2026
+2026	talk	From Workarounds to Root Causes: Experience Using Agentic Workflows to Debug Complex Browser GPU Compiler Stacks	Abhijit Ramesh#357/4210;Reese Levine#339/0894;Tyler Sorensen#44/9607-1	https://pldi26.sigplan.org/home/page-2026
+2026	talk	Event-based Design Abstractions for Agent Harnesses	McCoy Becker#380/6408;Matin Ghavami#305/4473;Fabian Zaiser#249/5578;Timothy J. O'Donnell#89/3188;Martin C. Rinard#r/MartinCRinard;Joshua B. Tenenbaum#t/JoshuaBTenenbaum;Vikash Mansinghka#23/1731	https://pldi26.sigplan.org/home/page-2026
+2026	talk	Lumos: Let there be Language Model System Certification	Isha Chaudhary#340/3920;Vedaant Jain#445/6980;Prineet Parhar#;Kavya Sachdeva#424/5182;Avaljot Singh#339/0936;Sayan Ranu#38/768;Gagandeep Singh#64/3747-1	https://pldi26.sigplan.org/home/page-2026
+2026	talk	Lazy Validation and Self-Healing for Agentic Programs	Theodoros Tsampouris#423/9221;Eleftherios Ioannidis#241/6379;Andreas Symeonidis#	https://pldi26.sigplan.org/home/page-2026
+2026	keynote	Can Coding Agents Write Verifiably Correct Software?	Shan Lu#31/5916-1	https://pldi26.sigplan.org/home/page-2026

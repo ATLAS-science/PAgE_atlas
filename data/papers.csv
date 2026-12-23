@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,session,Organizers,,,,page2026.txt
+1,2026,talk,Organizing committee,Shraddha Barke (organizer); Peli de Halleux (organizer); Dan Grossman (organizer); Madan Musuvathi (organizer); Dawn Song (organizer); Ben Zorn (organizer),Organizers,,page2026.txt
+1,2026,session,Programme,,,,page2026.txt
+1,2026,keynote,Formal Methods for Frontier AI Systems,Gagandeep Singh,Programme,,page2026.txt
+1,2026,talk,Agentic Code Reasoning,Shubham Ugare; Satish Chandra,Programme,,page2026.txt
+1,2026,talk,Towards Verified Code Reasoning by LLMs,Meghana Aparna Sistla; Gogul Balakrishnan; Patrick Rondon; José Pablo Cambronero; Michele Tufano; Satish Chandra,Programme,,page2026.txt
+1,2026,talk,"Testing, Credible Compilation, and Verification in the Axon Verified Compiler in Lean and Claude Code",Martin C. Rinard,Programme,,page2026.txt
+1,2026,talk,The Next Frontier for AI-Generated Kernels: Correctness,Guido Martínez; Tyler Sorensen,Programme,,page2026.txt
+1,2026,talk,Testing LLM-Generated Distributed Protocol Code,Ankush Das; Brendan Coyne,Programme,,page2026.txt
+1,2026,talk,Combining Agentic AI and Lightweight Formal Methods To Find Bugs in a Production Hypervisor,Hiroyuki Katsura; Kayvan Memarian; Peter Sewell,Programme,,page2026.txt
+1,2026,talk,From Workarounds to Root Causes: Experience Using Agentic Workflows to Debug Complex Browser GPU Compiler Stacks,Abhijit Ramesh; Reese Levine; Tyler Sorensen,Programme,,page2026.txt
+1,2026,talk,Event-based Design Abstractions for Agent Harnesses,McCoy Becker; Matin Ghavami; Fabian Zaiser; Timothy J. O'Donnell; Martin C. Rinard; Joshua B. Tenenbaum; Vikash Mansinghka,Programme,,page2026.txt
+1,2026,talk,Lumos: Let there be Language Model System Certification,Isha Chaudhary; Vedaant Jain; Prineet Parhar; Kavya Sachdeva; Avaljot Singh; Sayan Ranu; Gagandeep Singh,Programme,,page2026.txt
+1,2026,talk,Lazy Validation and Self-Healing for Agentic Programs,Theodoros Tsampouris; Eleftherios Ioannidis; Andreas Symeonidis,Programme,,page2026.txt
+1,2026,keynote,Can Coding Agents Write Verifiably Correct Software?,Shan Lu,Programme,,page2026.txt
