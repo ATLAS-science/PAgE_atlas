@@ -1,0 +1,3 @@
+# One row per edition of PAgE. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2026	1	pldi	June 15, 2026	Boulder, CO, USA	https://pldi26.sigplan.org/home/page-2026
